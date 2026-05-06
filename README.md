@@ -33,4 +33,4 @@ Characterization of the performance of the engine for its operation at off desig
 - Toolboxes: Optimization Toolbox, Aerospace Toolbox
 
 ## Usage
-Run the corresponding `OutputX_Y.m` scripts.
+Run the corresponding `OutputX_Y.m` scripts. Extract everything inside the same folder before running.
